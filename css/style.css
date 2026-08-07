@@ -65,13 +65,15 @@ a:hover { text-decoration: underline; }
   height: 64px;
 }
 
-.nav-univ {
-  margin-left: 18px;
+.nav-knut {
+  margin-left: 14px;
+  padding-left: 16px;
+  border-left: 1px solid var(--border);
   display: flex;
   align-items: center;
   flex-shrink: 0;
 }
-.nav-univ img { height: 38px; width: 38px; }
+.nav-knut img { height: 30px; width: auto; }
 
 .nav-brand {
   display: flex;
@@ -127,10 +129,13 @@ a:hover { text-decoration: underline; }
   color: var(--ink);
 }
 
+@media (max-width: 520px) {
+  .nav-knut { display: none; }
+}
+
 @media (max-width: 920px) {
   .nav-toggle { display: block; margin-left: auto; }
-  .nav-univ { margin-left: 12px; }
-  .nav-univ img { height: 34px; width: 34px; }
+  .nav-knut img { height: 26px; }
   .nav-links {
     display: none;
     position: absolute;
