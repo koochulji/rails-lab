@@ -101,12 +101,6 @@ const PUBLICATIONS = [
     venue: "Automation in Construction"
   },
   {
-    category: "ai", status: "review", year: 2026,
-    authors: "K. Ji, G.-H. Wang, J.-S. Jeon",
-    title: "Probabilistic Life-Cycle Assessment of Railway Turnout Components Incorporating Imperfect Maintenance and Structural Failure Risk",
-    venue: "Structural Safety"
-  },
-  {
     category: "structural", status: "review", year: 2026,
     authors: "K. Ji, J. Choe",
     title: "Fatigue Life Assessment and Critical Defect Size of Thermite-Welded Rails under High-Speed Field Loads",
