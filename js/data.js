@@ -8,6 +8,12 @@
 const NEWS = [
   {
     date: "Aug 2026",
+    tag: "Paper",
+    title: "New paper in Developments in the Built Environment",
+    body: "\"Risk-Informed Maintenance Optimization of Railway Turnout Components: A 20-Year Empirical Reliability Framework with Imperfect Maintenance\" is now in press (available online, Aug 2026)."
+  },
+  {
+    date: "Aug 2026",
     tag: "Lab",
     title: "RAILS Lab launches at KNUT",
     body: "Prof. Koochul Ji joins the Department of Railway Infrastructure Engineering at Korea National University of Transportation as an Assistant Professor, founding the Railway AI & Intelligent Life-cycle Systems (RAILS) Lab."
@@ -138,6 +144,12 @@ const PUBLICATIONS = [
   },
 
   /* ---- Published ---- */
+  {
+    category: "ai", status: "published", year: 2026,
+    authors: "K. Ji, G.-H. Wang, O. Kwon, J.-S. Jeon",
+    title: "Risk-Informed Maintenance Optimization of Railway Turnout Components: A 20-Year Empirical Reliability Framework with Imperfect Maintenance",
+    venue: "Developments in the Built Environment"
+  },
   {
     category: "materials", status: "published", year: 2026,
     authors: "B. Yoon, Y. Seo, K. Ji, H. Choo",
