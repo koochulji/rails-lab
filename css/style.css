@@ -62,9 +62,16 @@ a:hover { text-decoration: underline; }
   padding: 0 24px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   height: 64px;
 }
+
+.nav-univ {
+  margin-left: 18px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.nav-univ img { height: 38px; width: 38px; }
 
 .nav-brand {
   display: flex;
@@ -89,6 +96,7 @@ a:hover { text-decoration: underline; }
   align-items: center;
   gap: 4px;
   list-style: none;
+  margin-left: auto;
 }
 
 .nav-links a {
@@ -120,7 +128,9 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 920px) {
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; margin-left: auto; }
+  .nav-univ { margin-left: 12px; }
+  .nav-univ img { height: 34px; width: 34px; }
   .nav-links {
     display: none;
     position: absolute;
