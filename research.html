@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research — RAILS Lab | KNUT</title>
+<link rel="icon" href="assets/knut_emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="index.html"><span><span class="brand-rails">RAILS</span> Lab</span><span class="brand-sub">@ KNUT</span></a>
+    <button class="nav-toggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="professor.html">Professor</a></li>
+      <li><a href="research.html" class="active">Research</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="join.html">Join Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Research</h1>
+    <p>We combine structural engineering, computational mechanics, and artificial intelligence to build the next generation of railway infrastructure technology.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="research-area" id="ai-design">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/><path d="M17.5 10v4"/></svg>
+      </div>
+      <div>
+        <h3>Generative AI &amp; Multi-Agent Systems for Structural Design Automation</h3>
+        <p>
+          We develop LLM/VLM-based multi-agent systems that transform unstructured engineering
+          standards into verifiable, code-compliant structural designs. Our flagship line of work,
+          <strong>TrackGenAI</strong>, automates railway track geometry design through a
+          neuro-symbolic pipeline with independent verification — bridging the gap between
+          natural-language design codes and trustworthy engineering calculations.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword">LLM / VLM</span><span class="keyword">Multi-Agent Systems</span><span class="keyword">RAG</span><span class="keyword">Neuro-Symbolic AI</span><span class="keyword">Design Automation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="research-area" id="lifecycle">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6l4 2v4"/><path d="M11 20v-9l4 3v6"/><path d="M17 20V7l4 3v10"/></svg>
+      </div>
+      <div>
+        <h3>Machine Learning for Infrastructure Life-Cycle Management</h3>
+        <p>
+          Using long-term maintenance records and environmental/operational data, we build machine
+          learning models — tree-based ensembles, TabPFN, and survival analysis — that predict the
+          remaining service life of railway tracks and components. We also develop probabilistic
+          life-cycle assessment frameworks that account for imperfect maintenance and structural
+          failure risk, enabling data-driven asset management decisions.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword">Remaining Service Life</span><span class="keyword">Survival Analysis</span><span class="keyword">Probabilistic LCA</span><span class="keyword">Structural Health Monitoring</span><span class="keyword">Asset Management</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="research-area" id="structural">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20"/><path d="M4 18V9l8-5 8 5v9"/><path d="M8 18v-5h8v5"/></svg>
+      </div>
+      <div>
+        <h3>Railway Track &amp; Bridge Structural Analysis, Fatigue &amp; Reliability</h3>
+        <p>
+          We assess the fatigue life and structural reliability of railway infrastructure through
+          combined laboratory testing, field measurement, and finite element analysis. Recent work
+          includes fatigue assessment of thermite-welded rails under high-speed field loads,
+          zone-specific Johnson-Cook material characterization of degraded tracks, and fragility
+          analysis of structures under extreme loads.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword">Fatigue &amp; Fracture</span><span class="keyword">FEM (ABAQUS)</span><span class="keyword">Field Measurement</span><span class="keyword">Structural Reliability</span><span class="keyword">Dynamic Analysis</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="research-area" id="materials">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><line x1="6.6" y1="7.2" x2="10.2" y2="10.4"/><line x1="17.4" y1="7.2" x2="13.8" y2="10.4"/><line x1="6.6" y1="16.8" x2="10.2" y2="13.6"/><line x1="17.4" y1="16.8" x2="13.8" y2="13.6"/></svg>
+      </div>
+      <div>
+        <h3>Computational Mechanics &amp; Advanced Construction Materials</h3>
+        <p>
+          From molecular dynamics simulation of polymer–mineral interfaces to inverse design of
+          TPMS-based meta-structures for broadband vibration attenuation, we study materials and
+          structures across scales. Applied material research includes low-power de-icing concrete
+          using hybrid carbon-based materials, PCM-enhanced cementitious composites, and geopolymer
+          binders for sustainable construction.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword">Molecular Dynamics</span><span class="keyword">Meta-Structures / TPMS</span><span class="keyword">Multiscale Modeling</span><span class="keyword">De-icing Concrete</span><span class="keyword">Sustainable Materials</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/knut_emblem.png" alt="KNUT emblem">
+          <div>
+            <div class="fb-name">RAILS Lab</div>
+            <div class="fb-sub">Railway AI &amp; Intelligent Life-cycle Systems</div>
+          </div>
+        </div>
+        <p>Department of Railway Infrastructure Engineering<br>
+        Korea National University of Transportation<br>
+        157 Cheoldobangmulgwan-ro, Uiwang-si, Gyeonggi-do, Republic of Korea</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="members.html">Members</a></li>
+          <li><a href="join.html">Join Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:kji9@ut.ac.kr">kji9@ut.ac.kr</a></li>
+          <li><a href="https://www.ut.ac.kr" target="_blank" rel="noopener">ut.ac.kr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RAILS Lab, Korea National University of Transportation.</span>
+      <span>Prof. Koochul Ji</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
