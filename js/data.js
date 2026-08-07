@@ -95,18 +95,6 @@ const PUB_CATEGORIES = {
 const PUBLICATIONS = [
   /* ---- Under review / in preparation (newest first) ---- */
   {
-    category: "ai", status: "review", year: 2026,
-    authors: "K. Ji, H.-Y. Jung",
-    title: "From Unstructured Railway Design Codes to Verifiable Calculations: A Neuro-Symbolic Pipeline with Independent Verification for Automated Railway Track Design",
-    venue: "Automation in Construction"
-  },
-  {
-    category: "structural", status: "review", year: 2026,
-    authors: "K. Ji, J. Choe",
-    title: "Fatigue Life Assessment and Critical Defect Size of Thermite-Welded Rails under High-Speed Field Loads",
-    venue: "Engineering Failure Analysis"
-  },
-  {
     category: "ai", status: "prep", year: 2026,
     authors: "K. Ji",
     title: "From Binary Certification to Continuous Risk Ranking in Railway Commissioning: A Dual-Index Framework under Domain Shift",
@@ -119,24 +107,29 @@ const PUBLICATIONS = [
     venue: "Developments in the Built Environment"
   },
   {
-    category: "ai", status: "prep", year: 2026,
-    authors: "K. Ji, J. Won",
-    title: "Zero-Shot Machine-Learning-Based Cross-Sensor Prediction Framework for Railway Commissioning Assessment",
-    venue: "Engineering Structures"
-  },
-  {
     category: "structural", status: "prep", year: 2026,
     authors: "K. Ji, E. Ahn, Y.-H. Bae",
     title: "Long-Term Chloride-Induced Damage Monitoring and Performance Classification of LVT Track Sleepers",
     venue: "Engineering Structures"
   },
   {
-    category: "structural", status: "prep", year: 2026,
+    category: "structural", status: "review", year: 2026,
     authors: "K. Ji, O. Kwon",
     title: "Dynamic Performance of Degraded Railway Tracks: Zone-Specific Johnson-Cook Characterization and High-Speed Structural Analysis",
     venue: "Engineering Structures"
   },
-
+  {
+    category: "ai", status: "review", year: 2026,
+    authors: "K. Ji, H.-Y. Jung",
+    title: "From Unstructured Railway Design Codes to Verifiable Calculations: A Neuro-Symbolic Pipeline with Independent Verification for Automated Railway Track Design",
+    venue: "Automation in Construction"
+  },
+  {
+    category: "structural", status: "review", year: 2026,
+    authors: "K. Ji, J. Choe",
+    title: "Fatigue Life Assessment and Critical Defect Size of Thermite-Welded Rails under High-Speed Field Loads",
+    venue: "Structural Control and Health Monitoring"
+  },
   /* ---- Published ---- */
   {
     category: "ai", status: "published", year: 2026,

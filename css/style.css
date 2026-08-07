@@ -387,8 +387,8 @@ a.card-link:hover { text-decoration: none; }
    -------------------------------------------------------------------------- */
 .profile-layout {
   display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 52px;
+  grid-template-columns: 230px 1fr;
+  gap: 48px;
   align-items: start;
 }
 @media (max-width: 820px) { .profile-layout { grid-template-columns: 1fr; } }
@@ -398,6 +398,7 @@ a.card-link:hover { text-decoration: none; }
 
 .profile-photo {
   width: 100%;
+  max-width: 230px;
   aspect-ratio: 3 / 3.6;
   border-radius: 16px;
   background: linear-gradient(160deg, var(--burgundy-tint), #EAD5D9);
