@@ -22,7 +22,40 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* --------------------------------------------------------------------------
+   Language (KO / EN): every text exists in both languages; hide the inactive one
+   -------------------------------------------------------------------------- */
+html[data-lang="ko"] body [lang="en"],
+html[data-lang="en"] body [lang="ko"] { display: none !important; }
+
+html[data-lang="ko"] body { word-break: keep-all; }
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px;
+  flex-shrink: 0;
+}
+.lang-switch button {
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gray-light);
+  background: none;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 9px;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+.lang-switch button:hover { color: var(--burgundy); }
+.lang-switch button.active { background: var(--burgundy); color: #fff; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
 body {
   font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -103,7 +136,7 @@ a:hover { text-decoration: underline; }
 
 .nav-links a {
   display: block;
-  padding: 8px 13px;
+  padding: 8px 10px;
   font-size: 0.92rem;
   font-weight: 500;
   color: var(--gray);
@@ -133,8 +166,9 @@ a:hover { text-decoration: underline; }
   .nav-knut { display: none; }
 }
 
-@media (max-width: 920px) {
-  .nav-toggle { display: block; margin-left: auto; }
+@media (max-width: 1100px) {
+  .lang-switch { margin-left: auto; }
+  .nav-toggle { display: block; margin-left: 6px; }
   .nav-knut img { height: 26px; }
   .nav-links {
     display: none;
@@ -190,6 +224,8 @@ a:hover { text-decoration: underline; }
   padding: 6px 16px;
   margin-bottom: 26px;
 }
+
+html[data-lang="ko"] .hero-kicker { letter-spacing: 0.02em; text-wrap: balance; }
 
 .hero h1 {
   font-size: clamp(2rem, 5vw, 3.3rem);
@@ -628,6 +664,8 @@ a.card-link:hover { text-decoration: none; }
   margin-left: 8px;
   vertical-align: 1px;
 }
+.pub-item .doi { font-size: 0.85rem; white-space: nowrap; }
+
 .status-review { background: #FFF3E0; color: #B26A00; }
 .status-prep { background: #ECEFF1; color: #546E7A; }
 

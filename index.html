@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko" data-lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAILS Lab — Railway AI & Intelligent Life-cycle Systems | KNUT</title>
-<meta name="description" content="RAILS Lab at Korea National University of Transportation — AI-driven structural design automation and intelligent life-cycle management for railway infrastructure. Led by Prof. Koochul Ji.">
+<title data-ko="RAILS Lab — 철도궤도 구조·재료 및 유지관리 연구실 | 국립한국교통대학교" data-en="RAILS Lab — Railway AI &amp; Intelligent Life-cycle Systems | KNUT">RAILS Lab — 철도궤도 구조·재료 및 유지관리 연구실 | 국립한국교통대학교</title>
+<script src="js/lang-init.js"></script>
+<meta name="description" content="철도궤도 구조·재료 및 유지관리 연구실(RAILS Lab), 국립한국교통대학교 철도인프라공학과 지구철 교수 연구실. RAILS Lab at Korea National University of Transportation — structural analysis, materials, and data-driven life-cycle management for railway infrastructure, led by Prof. Koochul Ji.">
 <link rel="icon" href="assets/knut_emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,20 +16,28 @@
 <header class="site-header">
   <nav class="nav">
     <a class="nav-brand" href="index.html"><span><span class="brand-rails">RAILS</span> Lab</span></a>
-    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="Korea National University of Transportation"><img src="assets/knut_logo_en.jpg" alt="Korea National University of Transportation"></a>
+    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="국립한국교통대학교 철도인프라공학과 · Korea National University of Transportation">
+      <img lang="ko" src="assets/knut_logo_ko_web.png" alt="국립한국교통대학교">
+      <img lang="en" src="assets/knut_logo_en_web.png" alt="Korea National University of Transportation">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active"><span lang="ko">홈</span><span lang="en">Home</span></a></li>
+      <li><a href="news.html"><span lang="ko">소식</span><span lang="en">News</span></a></li>
+      <li><a href="professor.html"><span lang="ko">교수 소개</span><span lang="en">Professor</span></a></li>
+      <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+      <li><a href="projects.html"><span lang="ko">연구 과제</span><span lang="en">Projects</span></a></li>
+      <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+      <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+      <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko">KO</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
     <button class="nav-toggle" aria-label="Menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="news.html">News</a></li>
-      <li><a href="professor.html">Professor</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="members.html">Members</a></li>
-      <li><a href="join.html">Join Us</a></li>
-    </ul>  </nav>
+  </nav>
 </header>
 
 <!-- Hero -->
@@ -59,16 +68,21 @@
     </g>
   </svg>
   <div class="hero-inner">
-    <span class="hero-kicker">Railway AI &amp; Intelligent Life-cycle Systems</span>
-    <h1>Engineering the future of railways with <span class="accent">AI &amp; data</span></h1>
-    <p class="lead">
-      RAILS Lab develops generative-AI-driven design automation and data-driven life-cycle
-      management for railway infrastructure — from track structural analysis to
-      machine-learning-based asset management.
+    <span class="hero-kicker"><span lang="ko">구조공학 · 철도궤도 구조·재료 및 유지관리 연구실</span><span lang="en">Railway AI &amp; Intelligent Life-cycle Systems</span></span>
+    <h1 lang="ko">구조와 재료에서 데이터까지,<br>더 <span class="accent">안전하고 오래가는</span> 철도궤도를 만듭니다</h1>
+    <h1 lang="en">Building <span class="accent">safer, longer-lasting</span> railway tracks — from structures and materials to data</h1>
+    <p class="lead" lang="ko">
+      RAILS Lab은 철도궤도의 구조해석·피로·신뢰성 평가와 첨단 궤도재료 개발을 중심으로 연구하며,
+      이를 데이터 기반 유지관리와 AI 기반 설계 자동화 기술로 확장하고 있습니다.
+    </p>
+    <p class="lead" lang="en">
+      RAILS Lab studies the structural behavior, fatigue, and reliability of railway tracks and
+      develops advanced track materials — extended by data-driven life-cycle management and
+      AI-based design automation.
     </p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="research.html">Our Research</a>
-      <a class="btn btn-ghost" href="join.html">Join Us →</a>
+      <a class="btn btn-primary" href="research.html"><span lang="ko">연구 분야 보기</span><span lang="en">Our Research</span></a>
+      <a class="btn btn-ghost" href="join.html"><span lang="ko">학생 모집 →</span><span lang="en">Join Us →</span></a>
     </div>
   </div>
 </section>
@@ -78,37 +92,42 @@
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">Research</div>
-      <h2>What we work on</h2>
-      <p class="sub">Our research bridges structural engineering and artificial intelligence to make railway infrastructure smarter, safer, and longer-lasting.</p>
+      <h2><span lang="ko">연구 분야</span><span lang="en">What we work on</span></h2>
+      <p class="sub" lang="ko">구조공학을 바탕으로 철도궤도의 구조·재료·유지관리를 연구하며, 데이터와 AI를 활용해 철도 인프라를 더 안전하고 오래가게 만듭니다.</p>
+      <p class="sub" lang="en">Grounded in structural engineering, our research spans the structures, materials, and maintenance of railway tracks — using data and AI to make railway infrastructure safer and longer-lasting.</p>
     </div>
     <div class="card-grid">
-      <a class="card card-link" href="research.html#ai-design">
-        <div class="icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/><path d="M17.5 10v4"/></svg>
-        </div>
-        <h3>AI Design Automation</h3>
-        <p>Generative AI (LLM/VLM), RAG, and multi-agent systems for automated, code-compliant railway track design.</p>
-      </a>
-      <a class="card card-link" href="research.html#lifecycle">
-        <div class="icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6l4 2v4"/><path d="M11 20v-9l4 3v6"/><path d="M17 20V7l4 3v10"/></svg>
-        </div>
-        <h3>ML Life-Cycle Management</h3>
-        <p>Machine learning and survival analysis for remaining-service-life prediction and probabilistic life-cycle assessment.</p>
-      </a>
       <a class="card card-link" href="research.html#structural">
         <div class="icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20"/><path d="M4 18V9l8-5 8 5v9"/><path d="M8 18v-5h8v5"/></svg>
         </div>
-        <h3>Structural Analysis &amp; Reliability</h3>
-        <p>Fatigue, fracture, and dynamic analysis of railway tracks and bridges with field-measured loads.</p>
+        <h3><span lang="ko">구조해석 및 신뢰성</span><span lang="en">Structural Analysis &amp; Reliability</span></h3>
+        <p lang="ko">현장 계측 하중을 반영한 철도궤도·교량의 피로, 파괴, 동적 해석과 비파괴 평가.</p>
+        <p lang="en">Fatigue, fracture, and dynamic analysis of railway tracks and bridges with field-measured loads, plus non-destructive evaluation.</p>
       </a>
       <a class="card card-link" href="research.html#materials">
         <div class="icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><line x1="6.6" y1="7.2" x2="10.2" y2="10.4"/><line x1="17.4" y1="7.2" x2="13.8" y2="10.4"/><line x1="6.6" y1="16.8" x2="10.2" y2="13.6"/><line x1="17.4" y1="16.8" x2="13.8" y2="13.6"/></svg>
         </div>
-        <h3>Computational Mechanics &amp; Materials</h3>
-        <p>Multiscale simulation, meta-structures for vibration mitigation, and advanced construction materials.</p>
+        <h3><span lang="ko">첨단 재료 및 계산역학</span><span lang="en">Materials &amp; Computational Mechanics</span></h3>
+        <p lang="ko">융빙 콘크리트, 진동저감용 메타구조 등 첨단 건설재료 개발과 멀티스케일 해석.</p>
+        <p lang="en">Advanced construction materials such as de-icing concrete and vibration-mitigating meta-structures, with multiscale simulation.</p>
+      </a>
+      <a class="card card-link" href="research.html#lifecycle">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6l4 2v4"/><path d="M11 20v-9l4 3v6"/><path d="M17 20V7l4 3v10"/></svg>
+        </div>
+        <h3><span lang="ko">데이터 기반 유지관리</span><span lang="en">ML Life-Cycle Management</span></h3>
+        <p lang="ko">머신러닝과 생존분석을 활용한 잔존수명 예측 및 확률론적 생애주기 평가.</p>
+        <p lang="en">Machine learning and survival analysis for remaining-service-life prediction and probabilistic life-cycle assessment.</p>
+      </a>
+      <a class="card card-link" href="research.html#ai-design">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/><path d="M17.5 10v4"/></svg>
+        </div>
+        <h3><span lang="ko">AI 설계 자동화</span><span lang="en">AI Design Automation</span></h3>
+        <p lang="ko">생성형 AI(LLM/VLM), RAG, 멀티에이전트 시스템을 활용한 설계기준 준수형 궤도설계 자동화.</p>
+        <p lang="en">Generative AI (LLM/VLM), RAG, and multi-agent systems for automated, code-compliant railway track design.</p>
       </a>
     </div>
   </div>
@@ -120,9 +139,9 @@
     <div class="section-head" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px;">
       <div>
         <div class="eyebrow">News</div>
-        <h2>Recent updates</h2>
+        <h2><span lang="ko">최근 소식</span><span lang="en">Recent updates</span></h2>
       </div>
-      <a class="more-link" href="news.html">All news →</a>
+      <a class="more-link" href="news.html"><span lang="ko">전체 소식 →</span><span lang="en">All news →</span></a>
     </div>
     <ul class="news-list" data-news-list data-limit="3"></ul>
   </div>
@@ -133,10 +152,11 @@
   <div class="container">
     <div class="recruit-banner">
       <div>
-        <h2>We are recruiting founding members!</h2>
-        <p>RAILS Lab is a brand-new lab launched in August 2026. We are looking for graduate students and undergraduate research interns passionate about AI and railway infrastructure.</p>
+        <h2><span lang="ko">창립 멤버를 모집합니다!</span><span lang="en">We are recruiting founding members!</span></h2>
+        <p lang="ko">RAILS Lab은 2026년 8월 문을 연 신생 연구실입니다. 철도 인프라와 구조공학, 그리고 데이터·AI 활용에 관심 있는 대학원생과 학부연구생을 찾고 있습니다.</p>
+        <p lang="en">RAILS Lab is a brand-new lab launched in August 2026. We are looking for graduate students and undergraduate research interns passionate about railway infrastructure, structural engineering, and data &amp; AI.</p>
       </div>
-      <a class="btn btn-primary" href="join.html">How to apply →</a>
+      <a class="btn btn-primary" href="join.html"><span lang="ko">지원 방법 →</span><span lang="en">How to apply →</span></a>
     </div>
   </div>
 </section>
@@ -146,27 +166,29 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="assets/knut_emblem.png" alt="KNUT emblem">
+          <img src="assets/knut_emblem.png" alt="">
           <div>
             <div class="fb-name">RAILS Lab</div>
-            <div class="fb-sub">Railway AI &amp; Intelligent Life-cycle Systems</div>
+            <div class="fb-sub"><span lang="ko">철도궤도 구조·재료 및 유지관리 연구실</span><span lang="en">Railway AI &amp; Intelligent Life-cycle Systems</span></div>
           </div>
         </div>
-        <p>Department of Railway Infrastructure Engineering<br>
+        <p lang="ko">국립한국교통대학교 철도대학 철도인프라공학과<br>
+        (16106) 경기도 의왕시 철도박물관로 157</p>
+        <p lang="en">Department of Railway Infrastructure Engineering<br>
         Korea National University of Transportation<br>
         157 Cheoldobangmulgwan-ro, Uiwang-si, Gyeonggi-do, Republic of Korea</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4><span lang="ko">바로가기</span><span lang="en">Pages</span></h4>
         <ul>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="members.html">Members</a></li>
-          <li><a href="join.html">Join Us</a></li>
+          <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+          <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+          <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+          <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4><span lang="ko">연락처</span><span lang="en">Contact</span></h4>
         <ul>
           <li><a href="mailto:kji9@ut.ac.kr">kji9@ut.ac.kr</a></li>
           <li><a href="https://www.ut.ac.kr" target="_blank" rel="noopener">ut.ac.kr</a></li>
@@ -174,8 +196,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 RAILS Lab, Korea National University of Transportation.</span>
-      <span>Prof. Koochul Ji</span>
+      <span><span lang="ko">© 2026 RAILS Lab, 국립한국교통대학교.</span><span lang="en">© 2026 RAILS Lab, Korea National University of Transportation.</span></span>
+      <span><span lang="ko">지구철 교수</span><span lang="en">Prof. Koochul Ji</span></span>
     </div>
   </div>
 </footer>

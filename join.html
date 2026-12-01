@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko" data-lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Join Us — RAILS Lab | KNUT</title>
+<title data-ko="학생 모집 — RAILS Lab | 국립한국교통대학교" data-en="Join Us — RAILS Lab | KNUT">학생 모집 — RAILS Lab | 국립한국교통대학교</title>
+<script src="js/lang-init.js"></script>
 <link rel="icon" href="assets/knut_emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,26 +15,35 @@
 <header class="site-header">
   <nav class="nav">
     <a class="nav-brand" href="index.html"><span><span class="brand-rails">RAILS</span> Lab</span></a>
-    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="Korea National University of Transportation"><img src="assets/knut_logo_en.jpg" alt="Korea National University of Transportation"></a>
+    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="국립한국교통대학교 철도인프라공학과 · Korea National University of Transportation">
+      <img lang="ko" src="assets/knut_logo_ko_web.png" alt="국립한국교통대학교">
+      <img lang="en" src="assets/knut_logo_en_web.png" alt="Korea National University of Transportation">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><span lang="ko">홈</span><span lang="en">Home</span></a></li>
+      <li><a href="news.html"><span lang="ko">소식</span><span lang="en">News</span></a></li>
+      <li><a href="professor.html"><span lang="ko">교수 소개</span><span lang="en">Professor</span></a></li>
+      <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+      <li><a href="projects.html"><span lang="ko">연구 과제</span><span lang="en">Projects</span></a></li>
+      <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+      <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+      <li><a href="join.html" class="active"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko">KO</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
     <button class="nav-toggle" aria-label="Menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="news.html">News</a></li>
-      <li><a href="professor.html">Professor</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="members.html">Members</a></li>
-      <li><a href="join.html" class="active">Join Us</a></li>
-    </ul>  </nav>
+  </nav>
 </header>
 
 <section class="page-hero">
   <div class="container">
-    <h1>Join Us</h1>
-    <p>Become a founding member of RAILS Lab — where railway engineering meets AI.</p>
+    <h1><span lang="ko">학생 모집</span><span lang="en">Join Us</span></h1>
+    <p lang="ko">철도궤도 공학이 데이터와 만나는 곳, RAILS Lab의 창립 멤버가 되어 주세요.</p>
+    <p lang="en">Become a founding member of RAILS Lab — where railway engineering meets data &amp; AI.</p>
   </div>
 </section>
 
@@ -42,68 +52,82 @@
 
     <div class="section-head">
       <div class="eyebrow">Openings</div>
-      <h2>Who we are looking for</h2>
-      <p class="sub">We welcome students from civil / railway / mechanical engineering, computer science, and related fields. You don't need to be an expert in everything — curiosity and persistence matter most.</p>
+      <h2><span lang="ko">이런 분을 찾습니다</span><span lang="en">Who we are looking for</span></h2>
+      <p class="sub" lang="ko">토목·철도·기계공학, 컴퓨터공학 및 관련 분야 학생 모두 환영합니다. 처음부터 모든 것을 잘할 필요는 없습니다 — 호기심과 끈기가 가장 중요합니다.</p>
+      <p class="sub" lang="en">We welcome students from civil / railway / mechanical engineering, computer science, and related fields. You don't need to be an expert in everything — curiosity and persistence matter most.</p>
     </div>
 
     <div class="join-grid">
       <div class="card">
-        <h3>Ph.D. / Integrated Students</h3>
-        <p style="margin-bottom:8px;">Lead your own research line from the ground up.</p>
+        <h3><span lang="ko">박사 / 석박사통합과정</span><span lang="en">Ph.D. / Integrated Students</span></h3>
+        <p style="margin-bottom:8px;" lang="ko">자신만의 연구 주제를 처음부터 이끌어 갑니다.</p>
+        <p style="margin-bottom:8px;" lang="en">Lead your own research line from the ground up.</p>
         <ul class="check-list">
-          <li>AI-driven structural design automation (TrackGenAI)</li>
-          <li>ML-based infrastructure life-cycle management</li>
-          <li>Full support for international conferences &amp; journals</li>
+          <li><span lang="ko">궤도 구조·재료 연구 (피로·신뢰성, 첨단 궤도재료)</span><span lang="en">Track structures &amp; materials (fatigue, reliability, advanced track materials)</span></li>
+          <li><span lang="ko">데이터 기반 유지관리 및 AI 설계 자동화(TrackGenAI)</span><span lang="en">Data-driven life-cycle management &amp; AI design automation (TrackGenAI)</span></li>
+          <li><span lang="ko">국제학술대회 발표 및 SCI 논문 게재 적극 지원</span><span lang="en">Full support for international conferences &amp; journals</span></li>
         </ul>
       </div>
       <div class="card">
-        <h3>M.S. Students</h3>
-        <p style="margin-bottom:8px;">Build a strong foundation in research and engineering.</p>
+        <h3><span lang="ko">석사과정</span><span lang="en">M.S. Students</span></h3>
+        <p style="margin-bottom:8px;" lang="ko">연구와 공학의 탄탄한 기초를 쌓습니다.</p>
+        <p style="margin-bottom:8px;" lang="en">Build a strong foundation in research and engineering.</p>
         <ul class="check-list">
-          <li>Railway track &amp; bridge structural analysis</li>
-          <li>Data analysis with real field &amp; maintenance data</li>
-          <li>Hands-on training: Python, ML, FEM (ABAQUS)</li>
+          <li><span lang="ko">철도궤도·교량 구조해석</span><span lang="en">Railway track &amp; bridge structural analysis</span></li>
+          <li><span lang="ko">실제 현장·유지보수 데이터 분석</span><span lang="en">Data analysis with real field &amp; maintenance data</span></li>
+          <li><span lang="ko">실무 교육: Python, 머신러닝, 유한요소해석(ABAQUS)</span><span lang="en">Hands-on training: Python, ML, FEM (ABAQUS)</span></li>
         </ul>
       </div>
       <div class="card">
-        <h3>Undergraduate Interns</h3>
-        <p style="margin-bottom:8px;">Experience real research before graduate school.</p>
+        <h3><span lang="ko">학부연구생</span><span lang="en">Undergraduate Interns</span></h3>
+        <p style="margin-bottom:8px;" lang="ko">대학원 진학 전에 실제 연구를 경험합니다.</p>
+        <p style="margin-bottom:8px;" lang="en">Experience real research before graduate school.</p>
         <ul class="check-list">
-          <li>Semester or vacation-period research internship</li>
-          <li>Mentored mini-projects with clear outcomes</li>
-          <li>Pathway to graduate study at RAILS Lab</li>
+          <li><span lang="ko">학기 중 또는 방학 중 연구 인턴십</span><span lang="en">Semester or vacation-period research internship</span></li>
+          <li><span lang="ko">목표가 분명한 멘토링 기반 미니 프로젝트</span><span lang="en">Mentored mini-projects with clear outcomes</span></li>
+          <li><span lang="ko">RAILS Lab 대학원 진학으로 이어지는 경로</span><span lang="en">Pathway to graduate study at RAILS Lab</span></li>
         </ul>
       </div>
     </div>
 
     <div class="section-head" style="margin-top:72px;">
       <div class="eyebrow">Why RAILS Lab</div>
-      <h2>What you can expect</h2>
+      <h2><span lang="ko">RAILS Lab에서 얻을 수 있는 것</span><span lang="en">What you can expect</span></h2>
     </div>
     <div class="join-grid">
       <div class="card">
-        <h3>Research at the frontier</h3>
-        <p>Work on generative AI, multi-agent systems, and machine learning applied to real railway infrastructure problems — a rare combination of domains with growing demand.</p>
+        <h3><span lang="ko">현장과 맞닿은 연구</span><span lang="en">Research grounded in real problems</span></h3>
+        <p lang="ko">구조공학과 재료 연구를 기반으로 데이터·AI 기술을 실제 철도 인프라 문제에 적용합니다. 수요는 늘고 있지만 갖춘 사람은 드문 역량을 쌓을 수 있습니다.</p>
+        <p lang="en">Apply structural engineering and materials research, together with data and AI, to real railway infrastructure problems — a rare combination of skills in growing demand.</p>
       </div>
       <div class="card">
-        <h3>Industry &amp; institute network</h3>
-        <p>Collaboration with the Korea Railroad Research Institute (KRRI) and industry partners built over Prof. Ji's years as a senior researcher — real data, real problems, real impact.</p>
+        <h3><span lang="ko">연구기관·산업체 네트워크</span><span lang="en">Industry &amp; institute network</span></h3>
+        <p lang="ko">지구철 교수가 선임연구원으로 일했던 한국철도기술연구원(KRRI) 및 산업계 파트너와 협력합니다. 실제 데이터로 현장의 실제 문제를 풀며 실질적인 성과를 만듭니다.</p>
+        <p lang="en">Collaboration with the Korea Railroad Research Institute (KRRI) and industry partners built over Prof. Ji's years as a senior researcher — real data, real problems, real impact.</p>
       </div>
       <div class="card">
-        <h3>Close mentoring</h3>
-        <p>As a founding member of a new lab, you will receive dense one-on-one mentoring on research, writing, and career development — the advantage of joining early.</p>
+        <h3><span lang="ko">밀착 지도</span><span lang="en">Close mentoring</span></h3>
+        <p lang="ko">신생 연구실의 창립 멤버로서 연구, 논문 작성, 진로에 대해 1:1로 촘촘한 지도를 받을 수 있습니다. 일찍 합류하는 사람만의 장점입니다.</p>
+        <p lang="en">As a founding member of a new lab, you will receive dense one-on-one mentoring on research, writing, and career development — the advantage of joining early.</p>
       </div>
     </div>
 
     <div class="apply-box">
-      <h3>How to apply</h3>
-      <p>
+      <h3><span lang="ko">지원 방법</span><span lang="en">How to apply</span></h3>
+      <p lang="ko">
+        <a href="mailto:kji9@ut.ac.kr"><strong>kji9@ut.ac.kr</strong></a>로
+        (1) 간단한 자기소개, (2) 이력서(CV), (3) 성적표(비공식 사본도 괜찮습니다)를 보내 주세요.
+        메일 제목은 <em>"[RAILS Lab] 지원 — 이름"</em>으로 써 주세요.
+        진지한 문의에는 모두 답장드립니다.
+      </p>
+      <p lang="en">
         Send an email to <a href="mailto:kji9@ut.ac.kr"><strong>kji9@ut.ac.kr</strong></a> with
         (1) a brief self-introduction, (2) your CV or resume, and (3) a transcript (informal is fine).
         Please write <em>"[RAILS Lab] Application — your name"</em> in the subject line.
         We respond to every serious inquiry.
       </p>
-      <a class="btn btn-burgundy" href="mailto:kji9@ut.ac.kr?subject=[RAILS Lab] Application">Email Prof. Ji →</a>
+      <a class="btn btn-burgundy" lang="ko" href="mailto:kji9@ut.ac.kr?subject=%5BRAILS%20Lab%5D%20%EC%A7%80%EC%9B%90">지구철 교수에게 메일 보내기 →</a>
+      <a class="btn btn-burgundy" lang="en" href="mailto:kji9@ut.ac.kr?subject=%5BRAILS%20Lab%5D%20Application">Email Prof. Ji →</a>
     </div>
 
   </div>
@@ -114,27 +138,29 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="assets/knut_emblem.png" alt="KNUT emblem">
+          <img src="assets/knut_emblem.png" alt="">
           <div>
             <div class="fb-name">RAILS Lab</div>
-            <div class="fb-sub">Railway AI &amp; Intelligent Life-cycle Systems</div>
+            <div class="fb-sub"><span lang="ko">철도궤도 구조·재료 및 유지관리 연구실</span><span lang="en">Railway AI &amp; Intelligent Life-cycle Systems</span></div>
           </div>
         </div>
-        <p>Department of Railway Infrastructure Engineering<br>
+        <p lang="ko">국립한국교통대학교 철도대학 철도인프라공학과<br>
+        (16106) 경기도 의왕시 철도박물관로 157</p>
+        <p lang="en">Department of Railway Infrastructure Engineering<br>
         Korea National University of Transportation<br>
         157 Cheoldobangmulgwan-ro, Uiwang-si, Gyeonggi-do, Republic of Korea</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4><span lang="ko">바로가기</span><span lang="en">Pages</span></h4>
         <ul>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="members.html">Members</a></li>
-          <li><a href="join.html">Join Us</a></li>
+          <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+          <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+          <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+          <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4><span lang="ko">연락처</span><span lang="en">Contact</span></h4>
         <ul>
           <li><a href="mailto:kji9@ut.ac.kr">kji9@ut.ac.kr</a></li>
           <li><a href="https://www.ut.ac.kr" target="_blank" rel="noopener">ut.ac.kr</a></li>
@@ -142,8 +168,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 RAILS Lab, Korea National University of Transportation.</span>
-      <span>Prof. Koochul Ji</span>
+      <span><span lang="ko">© 2026 RAILS Lab, 국립한국교통대학교.</span><span lang="en">© 2026 RAILS Lab, Korea National University of Transportation.</span></span>
+      <span><span lang="ko">지구철 교수</span><span lang="en">Prof. Koochul Ji</span></span>
     </div>
   </div>
 </footer>

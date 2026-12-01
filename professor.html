@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko" data-lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Professor — RAILS Lab | KNUT</title>
+<title data-ko="교수 소개 — RAILS Lab | 국립한국교통대학교" data-en="Professor — RAILS Lab | KNUT">교수 소개 — RAILS Lab | 국립한국교통대학교</title>
+<script src="js/lang-init.js"></script>
 <link rel="icon" href="assets/knut_emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,26 +15,35 @@
 <header class="site-header">
   <nav class="nav">
     <a class="nav-brand" href="index.html"><span><span class="brand-rails">RAILS</span> Lab</span></a>
-    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="Korea National University of Transportation"><img src="assets/knut_logo_en.jpg" alt="Korea National University of Transportation"></a>
+    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="국립한국교통대학교 철도인프라공학과 · Korea National University of Transportation">
+      <img lang="ko" src="assets/knut_logo_ko_web.png" alt="국립한국교통대학교">
+      <img lang="en" src="assets/knut_logo_en_web.png" alt="Korea National University of Transportation">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><span lang="ko">홈</span><span lang="en">Home</span></a></li>
+      <li><a href="news.html"><span lang="ko">소식</span><span lang="en">News</span></a></li>
+      <li><a href="professor.html" class="active"><span lang="ko">교수 소개</span><span lang="en">Professor</span></a></li>
+      <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+      <li><a href="projects.html"><span lang="ko">연구 과제</span><span lang="en">Projects</span></a></li>
+      <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+      <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+      <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko">KO</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
     <button class="nav-toggle" aria-label="Menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="news.html">News</a></li>
-      <li><a href="professor.html" class="active">Professor</a></li>
-      <li><a href="research.html">Research</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="members.html">Members</a></li>
-      <li><a href="join.html">Join Us</a></li>
-    </ul>  </nav>
+  </nav>
 </header>
 
 <section class="page-hero">
   <div class="container">
-    <h1>Professor</h1>
-    <p>Koochul Ji, Ph.D. — Assistant Professor, Department of Railway Infrastructure Engineering</p>
+    <h1><span lang="ko">교수 소개</span><span lang="en">Professor</span></h1>
+    <p lang="ko">지구철 교수 — 국립한국교통대학교 철도대학 철도인프라공학과 조교수 · 전공 분야: 구조공학</p>
+    <p lang="en">Koochul Ji, Ph.D. — Assistant Professor, Department of Railway Infrastructure Engineering</p>
   </div>
 </section>
 
@@ -44,10 +54,12 @@
       <!-- Left: photo & contacts -->
       <aside class="profile-side">
         <div class="profile-photo">
-          <img src="assets/professor.jpg" alt="Prof. Koochul Ji">
+          <img src="assets/professor.jpg" alt="지구철 교수 · Prof. Koochul Ji">
         </div>
-        <h2>Koochul Ji <span style="font-weight:500; color:var(--gray); font-size:0.95rem;">지구철</span></h2>
-        <p class="title">Assistant Professor<br>Dept. of Railway Infrastructure Engineering<br>Korea National University of Transportation</p>
+        <h2 lang="ko">지구철 <span style="font-weight:500; color:var(--gray); font-size:0.95rem;">Koochul Ji</span></h2>
+        <h2 lang="en">Koochul Ji <span style="font-weight:500; color:var(--gray); font-size:0.95rem;">지구철</span></h2>
+        <p class="title" lang="ko">조교수<br>철도대학 철도인프라공학과<br>국립한국교통대학교</p>
+        <p class="title" lang="en">Assistant Professor<br>Dept. of Railway Infrastructure Engineering<br>Korea National University of Transportation</p>
         <div class="profile-contacts">
           <a href="mailto:kji9@ut.ac.kr">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -55,11 +67,11 @@
           </a>
           <span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +82-31-460-0562
+            <span lang="ko">031-460-0562</span><span lang="en">+82-31-460-0562</span>
           </span>
           <span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Uiwang Campus, KNUT
+            <span lang="ko">의왕캠퍼스 철도공학관 402호</span><span lang="en">Uiwang Campus, KNUT</span>
           </span>
         </div>
       </aside>
@@ -67,45 +79,57 @@
       <!-- Right: CV -->
       <div>
         <div class="cv-block">
-          <h3>Education</h3>
+          <h3><span lang="ko">학력</span><span lang="en">Education</span></h3>
           <ul class="timeline">
             <li>
               <span class="t-date">2015 – 2020</span>
-              <span class="t-body">
-                <strong>Ph.D., Civil and Environmental Engineering</strong> — Georgia Institute of Technology, Atlanta, USA
-              </span>
+              <span class="t-body" lang="ko"><strong>공학박사, 토목환경공학</strong> — 조지아공과대학교(Georgia Institute of Technology), 미국 애틀랜타</span>
+              <span class="t-body" lang="en"><strong>Ph.D., Civil and Environmental Engineering</strong> — Georgia Institute of Technology, Atlanta, USA</span>
             </li>
             <li>
               <span class="t-date">2008 – 2015</span>
-              <span class="t-body"><strong>B.S., Civil Engineering</strong> — Kyungpook National University, Daegu, Korea</span>
+              <span class="t-body" lang="ko"><strong>공학사, 토목공학</strong> — 경북대학교, 대구</span>
+              <span class="t-body" lang="en"><strong>B.S., Civil Engineering</strong> — Kyungpook National University, Daegu, Korea</span>
             </li>
           </ul>
         </div>
 
         <div class="cv-block">
-          <h3>Professional Experience</h3>
+          <h3><span lang="ko">경력</span><span lang="en">Professional Experience</span></h3>
           <ul class="timeline">
             <li>
-              <span class="t-date">2026.8 – Present</span>
-              <span class="t-body"><strong>Assistant Professor</strong>, Dept. of Railway Infrastructure Engineering, Korea National University of Transportation
+              <span class="t-date"><span lang="ko">2026.8 – 현재</span><span lang="en">2026.8 – Present</span></span>
+              <span class="t-body" lang="ko"><strong>조교수</strong>, 국립한국교통대학교 철도대학 철도인프라공학과
+                <span class="t-detail">철도궤도 구조·재료 및 유지관리 연구실(RAILS Lab) 책임교수</span>
+              </span>
+              <span class="t-body" lang="en"><strong>Assistant Professor</strong>, Dept. of Railway Infrastructure Engineering, Korea National University of Transportation
                 <span class="t-detail">Director of RAILS Lab (Railway AI &amp; Intelligent Life-cycle Systems)</span>
               </span>
             </li>
             <li>
               <span class="t-date">2022 – 2026.7</span>
-              <span class="t-body"><strong>Senior Researcher</strong>, Track &amp; Civil Infrastructure Division, Korea Railroad Research Institute (KRRI)
-                <span class="t-detail">AI-driven track design automation (TrackGenAI), ML-based infrastructure life-cycle management, railway track structural analysis, meta-structure vibration mitigation</span>
+              <span class="t-body" lang="ko"><strong>선임연구원</strong>, 한국철도기술연구원(KRRI) 궤도토목본부
+                <span class="t-detail">궤도 구조해석, ML 기반 인프라 생애주기 관리, 메타구조 진동저감, AI 기반 궤도설계 자동화(TrackGenAI)</span>
+              </span>
+              <span class="t-body" lang="en"><strong>Senior Researcher</strong>, Track &amp; Civil Infrastructure Division, Korea Railroad Research Institute (KRRI)
+                <span class="t-detail">Railway track structural analysis, ML-based infrastructure life-cycle management, meta-structure vibration mitigation, AI-driven track design automation (TrackGenAI)</span>
               </span>
             </li>
             <li>
               <span class="t-date">2021 – 2022</span>
-              <span class="t-body"><strong>Senior Professional</strong>, Global Loss Control, Samsung Fire &amp; Marine Insurance
+              <span class="t-body" lang="ko"><strong>책임연구원</strong>, 삼성화재해상보험 Global Loss Control
+                <span class="t-detail">반도체 공장·데이터센터 등 첨단 산업시설 대상 강풍·지진·홍수 자연재해 리스크 컨설팅</span>
+              </span>
+              <span class="t-body" lang="en"><strong>Senior Professional</strong>, Global Loss Control, Samsung Fire &amp; Marine Insurance
                 <span class="t-detail">Natural-disaster risk consulting for high-tech industrial facilities (semiconductor fabs, data centers) against wind, seismic, and flood hazards</span>
               </span>
             </li>
             <li>
               <span class="t-date">2015 – 2020</span>
-              <span class="t-body"><strong>Graduate Research Assistant</strong>, Georgia Institute of Technology
+              <span class="t-body" lang="ko"><strong>대학원 연구조교</strong>, 조지아공과대학교(Georgia Tech)
+                <span class="t-detail">조지아주 교통국(GDOT) 과제 — 에폭시로 보수한 프리스트레스트 콘크리트 교량 거더 연구, 멀티스케일 유한요소해석 및 분자동역학 시뮬레이션</span>
+              </span>
+              <span class="t-body" lang="en"><strong>Graduate Research Assistant</strong>, Georgia Institute of Technology
                 <span class="t-detail">Georgia DOT project on epoxy-repaired prestressed concrete bridge girders; multiscale FEM and molecular dynamics simulation</span>
               </span>
             </li>
@@ -113,28 +137,29 @@
         </div>
 
         <div class="cv-block">
-          <h3>Honors &amp; Awards</h3>
+          <h3><span lang="ko">수상</span><span lang="en">Honors &amp; Awards</span></h3>
           <ul class="timeline">
-            <li><span class="t-date">2026</span><span class="t-body"><strong>Excellence Paper Award</strong>, Korea Railroad Research Institute</span></li>
-            <li><span class="t-date">2024</span><span class="t-body"><strong>Excellence Award</strong>, Korea Railroad Research Institute</span></li>
-            <li><span class="t-date">2019</span><span class="t-body"><strong>Outstanding Graduate Research Award</strong>, ASCE Georgia Chapter Symposium</span></li>
-            <li><span class="t-date">2008 – 2014</span><span class="t-body"><strong>Academic Excellence Scholarship</strong>, Kyungpook National University</span></li>
+            <li><span class="t-date">2026</span><span class="t-body" lang="ko"><strong>신진과학자상</strong>, 한국철도학회</span><span class="t-body" lang="en"><strong>Young Scientist Award</strong>, Korean Society for Railway</span></li>
+            <li><span class="t-date">2026</span><span class="t-body" lang="ko"><strong>우수논문상</strong>, 한국철도기술연구원</span><span class="t-body" lang="en"><strong>Excellence Paper Award</strong>, Korea Railroad Research Institute</span></li>
+            <li><span class="t-date">2024</span><span class="t-body" lang="ko"><strong>우수상</strong>, 한국철도기술연구원</span><span class="t-body" lang="en"><strong>Excellence Award</strong>, Korea Railroad Research Institute</span></li>
+            <li><span class="t-date">2019</span><span class="t-body" lang="ko"><strong>우수 대학원 연구상</strong>, ASCE Georgia Chapter Symposium</span><span class="t-body" lang="en"><strong>Outstanding Graduate Research Award</strong>, ASCE Georgia Chapter Symposium</span></li>
+            <li><span class="t-date">2008 – 2014</span><span class="t-body" lang="ko"><strong>성적우수 장학금</strong>, 경북대학교</span><span class="t-body" lang="en"><strong>Academic Excellence Scholarship</strong>, Kyungpook National University</span></li>
           </ul>
         </div>
 
         <div class="cv-block">
-          <h3>Professional Service</h3>
+          <h3><span lang="ko">학회 및 대외활동</span><span lang="en">Professional Service</span></h3>
           <ul class="timeline">
-            <li><span class="t-date">2026 – Present</span><span class="t-body"><strong>Board of Directors &amp; Magazine Editorial Board</strong>, Korean Society for Advanced Composite Structures (KOSACS)</span></li>
-            <li><span class="t-date">2025 – Present</span><span class="t-body"><strong>Editorial Board</strong>, KSCE Magazine, Korean Society of Civil Engineers</span></li>
-            <li><span class="t-date">2025 – Present</span><span class="t-body"><strong>Committee Member</strong>, KIBSE Railway Bridge Committee · KSCM Railway Committee · KSSC Railway Committee</span></li>
+            <li><span class="t-date"><span lang="ko">2026 – 현재</span><span lang="en">2026 – Present</span></span><span class="t-body" lang="ko"><strong>이사 및 학회지 편집위원</strong>, 한국복합신소재구조학회(KOSACS)</span><span class="t-body" lang="en"><strong>Board of Directors &amp; Magazine Editorial Board</strong>, Korean Society for Advanced Composite Structures (KOSACS)</span></li>
+            <li><span class="t-date"><span lang="ko">2025 – 현재</span><span lang="en">2025 – Present</span></span><span class="t-body" lang="ko"><strong>학회지 편집위원</strong>, 대한토목학회</span><span class="t-body" lang="en"><strong>Editorial Board</strong>, KSCE Magazine, Korean Society of Civil Engineers</span></li>
+            <li><span class="t-date"><span lang="ko">2025 – 현재</span><span lang="en">2025 – Present</span></span><span class="t-body" lang="ko"><strong>위원</strong>, 한국교량및구조공학회 철도교량위원회 · KSCM 철도위원회 · 한국강구조학회 철도위원회</span><span class="t-body" lang="en"><strong>Committee Member</strong>, KIBSE Railway Bridge Committee · KSCM Railway Committee · KSSC Railway Committee</span></li>
           </ul>
         </div>
 
         <div class="cv-block">
-          <h3>Licenses</h3>
+          <h3><span lang="ko">자격</span><span lang="en">Licenses</span></h3>
           <ul class="timeline">
-            <li><span class="t-date"></span><span class="t-body"><strong>FE Civil</strong> (Georgia, USA) · <strong>Korean Civil Engineering Professional License</strong></span></li>
+            <li><span class="t-date"></span><span class="t-body" lang="ko"><strong>FE Civil</strong> (미국 조지아주) · <strong>토목기사</strong></span><span class="t-body" lang="en"><strong>FE Civil</strong> (Georgia, USA) · <strong>Korean Civil Engineering Professional License</strong></span></li>
           </ul>
         </div>
       </div>
@@ -148,27 +173,29 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="assets/knut_emblem.png" alt="KNUT emblem">
+          <img src="assets/knut_emblem.png" alt="">
           <div>
             <div class="fb-name">RAILS Lab</div>
-            <div class="fb-sub">Railway AI &amp; Intelligent Life-cycle Systems</div>
+            <div class="fb-sub"><span lang="ko">철도궤도 구조·재료 및 유지관리 연구실</span><span lang="en">Railway AI &amp; Intelligent Life-cycle Systems</span></div>
           </div>
         </div>
-        <p>Department of Railway Infrastructure Engineering<br>
+        <p lang="ko">국립한국교통대학교 철도대학 철도인프라공학과<br>
+        (16106) 경기도 의왕시 철도박물관로 157</p>
+        <p lang="en">Department of Railway Infrastructure Engineering<br>
         Korea National University of Transportation<br>
         157 Cheoldobangmulgwan-ro, Uiwang-si, Gyeonggi-do, Republic of Korea</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4><span lang="ko">바로가기</span><span lang="en">Pages</span></h4>
         <ul>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="members.html">Members</a></li>
-          <li><a href="join.html">Join Us</a></li>
+          <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+          <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+          <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+          <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4><span lang="ko">연락처</span><span lang="en">Contact</span></h4>
         <ul>
           <li><a href="mailto:kji9@ut.ac.kr">kji9@ut.ac.kr</a></li>
           <li><a href="https://www.ut.ac.kr" target="_blank" rel="noopener">ut.ac.kr</a></li>
@@ -176,8 +203,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 RAILS Lab, Korea National University of Transportation.</span>
-      <span>Prof. Koochul Ji</span>
+      <span><span lang="ko">© 2026 RAILS Lab, 국립한국교통대학교.</span><span lang="en">© 2026 RAILS Lab, Korea National University of Transportation.</span></span>
+      <span><span lang="ko">지구철 교수</span><span lang="en">Prof. Koochul Ji</span></span>
     </div>
   </div>
 </footer>

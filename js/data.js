@@ -2,45 +2,79 @@
    RAILS Lab — site data
    To add a news item, publication, or project, add one entry to the
    corresponding array below. Newest items first.
+
+   Bilingual fields: write xxx_ko (한국어) and xxx_en (English).
+   If you write only one of them, that text is shown in both languages.
    ========================================================================== */
 
-/* ---- News --------------------------------------------------------------- */
+/* ---- News ---------------------------------------------------------------
+   tag: Paper | Award | Lab | Recruiting | Service | Project
+        (shown as 논문 | 수상 | 연구실 | 모집 | 학회활동 | 과제 in Korean)
+   ------------------------------------------------------------------------- */
 const NEWS = [
   {
-    date: "Aug 2026",
+    date: "2026.11",
     tag: "Paper",
-    title: "New paper in Developments in the Built Environment",
-    body: "\"Risk-Informed Maintenance Optimization of Railway Turnout Components: A 20-Year Empirical Reliability Framework with Imperfect Maintenance\" is now in press (available online, Aug 2026)."
+    title_ko: "Structural Control and Health Monitoring 논문 게재",
+    title_en: "New paper in Structural Control and Health Monitoring",
+    body_ko: "고속철도 현장 하중을 받는 테르밋 용접 레일의 피로수명과 임계 결함 크기를 평가한 논문 \"Fatigue-Life Assessment and Critical Defect Size of Thermite-Welded Rails Under High-Speed Field Loads\"가 게재되었습니다.",
+    body_en: "\"Fatigue-Life Assessment and Critical Defect Size of Thermite-Welded Rails Under High-Speed Field Loads\" has been published in Structural Control and Health Monitoring (Nov 2026)."
   },
   {
-    date: "Aug 2026",
+    date: "2026.10",
+    tag: "Award",
+    title_ko: "한국철도학회 신진과학자상 수상",
+    title_en: "Young Scientist Award, Korean Society for Railway",
+    body_ko: "지구철 교수가 2026 한국철도학회 정기총회 및 추계학술대회(10월 29일, 제주)에서 신진과학자상을 수상했습니다.",
+    body_en: "Prof. Ji received the Young Scientist Award from the Korean Society for Railway at its 2026 Annual Meeting and Autumn Conference (Oct 29, Jeju)."
+  },
+  {
+    date: "2026.08",
+    tag: "Paper",
+    title_ko: "Developments in the Built Environment 논문 게재",
+    title_en: "New paper in Developments in the Built Environment",
+    body_ko: "20년간의 유지보수 데이터를 바탕으로 분기기 부품의 위험도 기반 유지보수 최적화 방법을 제시한 논문 \"Risk-Informed Maintenance Optimization of Railway Turnout Components\"가 온라인 게재되었습니다(In press).",
+    body_en: "\"Risk-Informed Maintenance Optimization of Railway Turnout Components: A 20-Year Empirical Reliability Framework with Imperfect Maintenance\" is now in press (available online, Aug 2026)."
+  },
+  {
+    date: "2026.08",
     tag: "Lab",
-    title: "RAILS Lab launches at KNUT",
-    body: "Prof. Koochul Ji joins the Department of Railway Infrastructure Engineering at Korea National University of Transportation as an Assistant Professor, founding the Railway AI & Intelligent Life-cycle Systems (RAILS) Lab."
+    title_ko: "RAILS Lab 개소",
+    title_en: "RAILS Lab launches at KNUT",
+    body_ko: "지구철 교수가 국립한국교통대학교 철도인프라공학과 조교수로 부임하며 철도궤도 구조·재료 및 유지관리 연구실(RAILS Lab)을 열었습니다.",
+    body_en: "Prof. Koochul Ji joins the Department of Railway Infrastructure Engineering at Korea National University of Transportation as an Assistant Professor, founding the Railway AI & Intelligent Life-cycle Systems (RAILS) Lab."
   },
   {
-    date: "Aug 2026",
+    date: "2026.08",
     tag: "Recruiting",
-    title: "We are recruiting founding members!",
-    body: "RAILS Lab is looking for its first graduate students (M.S. / Ph.D. / combined) and undergraduate research interns. See the Join Us page for details."
+    title_ko: "창립 멤버를 모집합니다!",
+    title_en: "We are recruiting founding members!",
+    body_ko: "RAILS Lab의 첫 대학원생(석사·박사·석박사통합과정)과 학부연구생을 모집합니다. 자세한 내용은 학생 모집 페이지를 참고하세요.",
+    body_en: "RAILS Lab is looking for its first graduate students (M.S. / Ph.D. / combined) and undergraduate research interns. See the Join Us page for details."
   },
   {
     date: "2026",
     tag: "Award",
-    title: "KRRI Excellence Paper Award",
-    body: "Prof. Ji received the Excellence Paper Award from the Korea Railroad Research Institute."
+    title_ko: "한국철도기술연구원 우수논문상 수상",
+    title_en: "KRRI Excellence Paper Award",
+    body_ko: "지구철 교수가 한국철도기술연구원 우수논문상을 수상했습니다.",
+    body_en: "Prof. Ji received the Excellence Paper Award from the Korea Railroad Research Institute."
   },
   {
     date: "2026",
     tag: "Paper",
-    title: "New papers in Acta Geotechnica and Applied Clay Science",
-    body: "Work on geopolymer-stabilized soft clay and dredged-sediment-derived reactive clay has been published."
+    title_ko: "Acta Geotechnica · Applied Clay Science 논문 게재",
+    title_en: "New papers in Acta Geotechnica and Applied Clay Science",
+    body_ko: "지오폴리머로 안정화한 연약 점토, 그리고 준설토를 활용한 반응성 점토에 관한 연구가 게재되었습니다.",
+    body_en: "Work on geopolymer-stabilized soft clay and dredged-sediment-derived reactive clay has been published."
   },
   {
     date: "2026",
     tag: "Service",
-    title: "Board of Directors & Editorial Board, KOSACS",
-    body: "Prof. Ji was appointed to the Board of Directors and the Magazine Editorial Board of the Korean Society for Advanced Composite Structures."
+    title_ko: "한국복합신소재구조학회 이사 및 학회지 편집위원 선임",
+    title_en: "Board of Directors & Editorial Board, KOSACS",
+    body_ko: "지구철 교수가 한국복합신소재구조학회(KOSACS) 이사 및 학회지 편집위원으로 선임되었습니다.",
+    body_en: "Prof. Ji was appointed to the Board of Directors and the Magazine Editorial Board of the Korean Society for Advanced Composite Structures."
   }
 ];
 
@@ -49,40 +83,58 @@ const PROJECTS = [
   {
     year: "2026",
     role: "Sub-PI",
-    title: "TrackGenAI Technology for Intelligent Track Design",
-    funder: "Korea Railroad Research Institute (KRRI)",
-    amount: "KRW 100M",
-    desc: "Generative AI, RAG, and multi-agent systems for automated, code-compliant railway track geometry design with independent verification."
+    title_ko: "지능형 궤도설계를 위한 TrackGenAI 기술 개발",
+    title_en: "TrackGenAI Technology for Intelligent Track Design",
+    funder_ko: "한국철도기술연구원",
+    funder_en: "Korea Railroad Research Institute (KRRI)",
+    amount_ko: "1억 원",
+    amount_en: "KRW 100M",
+    desc_ko: "생성형 AI, RAG, 멀티에이전트 시스템으로 설계기준에 부합하는 궤도 선형설계를 자동화하고 독립적으로 검증하는 기술 개발.",
+    desc_en: "Generative AI, RAG, and multi-agent systems for automated, code-compliant railway track geometry design with independent verification."
   },
   {
     year: "2025",
     role: "PI",
-    title: "Free-Form Shape Optimization of Rail Pads and Sleepers",
-    funder: "Korea Railroad Research Institute (KRRI)",
-    amount: "KRW 50M",
-    desc: "Free-form design shape optimization of railway track components for improved structural and vibration performance."
+    title_ko: "레일패드 및 침목의 자유형상 최적화 연구",
+    title_en: "Free-Form Shape Optimization of Rail Pads and Sleepers",
+    funder_ko: "한국철도기술연구원",
+    funder_en: "Korea Railroad Research Institute (KRRI)",
+    amount_ko: "5천만 원",
+    amount_en: "KRW 50M",
+    desc_ko: "구조 및 진동 성능 향상을 위한 궤도 부품의 자유형상 설계 최적화.",
+    desc_en: "Free-form design shape optimization of railway track components for improved structural and vibration performance."
   },
   {
     year: "2025",
     role: "Sub-PI",
-    title: "Development Planning of TrackGenAI for Intelligent Track Design",
-    funder: "Korea Railroad Research Institute (KRRI)",
-    amount: "KRW 20M",
-    desc: "Planning study for the TrackGenAI research program on AI-driven railway track design automation."
+    title_ko: "지능형 궤도설계 TrackGenAI 기술개발 기획연구",
+    title_en: "Development Planning of TrackGenAI for Intelligent Track Design",
+    funder_ko: "한국철도기술연구원",
+    funder_en: "Korea Railroad Research Institute (KRRI)",
+    amount_ko: "2천만 원",
+    amount_en: "KRW 20M",
+    desc_ko: "AI 기반 궤도설계 자동화를 위한 TrackGenAI 연구사업 기획.",
+    desc_en: "Planning study for the TrackGenAI research program on AI-driven railway track design automation."
   },
   {
     year: "2024",
     role: "PI",
-    title: "Low-Power De-icing Concrete for Railway Structures Using Hybrid Carbon-Based Materials",
-    funder: "Korea Railroad Research Institute (KRRI)",
-    amount: "KRW 200M",
-    desc: "Development of electrically conductive, low-power de-icing concrete using hybrid carbon-based materials for railway infrastructure."
+    title_ko: "하이브리드 탄소재료 기반 철도구조물용 저전력 융빙 콘크리트 개발",
+    title_en: "Low-Power De-icing Concrete for Railway Structures Using Hybrid Carbon-Based Materials",
+    funder_ko: "한국철도기술연구원",
+    funder_en: "Korea Railroad Research Institute (KRRI)",
+    amount_ko: "2억 원",
+    amount_en: "KRW 200M",
+    desc_ko: "하이브리드 탄소계 소재를 활용한 철도 인프라용 전기전도성 저전력 융빙 콘크리트 개발.",
+    desc_en: "Development of electrically conductive, low-power de-icing concrete using hybrid carbon-based materials for railway infrastructure."
   }
 ];
 
 /* ---- Publications -------------------------------------------------------
    category: "ai" | "structural" | "compmech" | "materials"
    status:   "published" | "review" | "prep"
+   doi:      optional, e.g. "10.1155/stc/6889216" (shown as a link)
+   Titles stay in English in both languages.
    Author name "K. Ji" is automatically highlighted.
    ------------------------------------------------------------------------- */
 const PUB_CATEGORIES = {
@@ -94,6 +146,12 @@ const PUB_CATEGORIES = {
 
 const PUBLICATIONS = [
   /* ---- Under review / in preparation (newest first) ---- */
+  {
+    category: "structural", status: "review", year: 2026,
+    authors: "K. Ji, Y. Bae, N.-H. Yi, K.-J. Shin, E. Ahn",
+    title: "Evaluation of Chloride-Induced Degradation in Low Vibration Track Sleepers: From Non-Destructive Testing to Structural Validation",
+    venue: "Nondestructive Testing and Evaluation"
+  },
   {
     category: "ai", status: "prep", year: 2026,
     authors: "K. Ji",
@@ -107,12 +165,6 @@ const PUBLICATIONS = [
     venue: "Developments in the Built Environment"
   },
   {
-    category: "structural", status: "prep", year: 2026,
-    authors: "K. Ji, E. Ahn, Y.-H. Bae",
-    title: "Long-Term Chloride-Induced Damage Monitoring and Performance Classification of LVT Track Sleepers",
-    venue: "Engineering Structures"
-  },
-  {
     category: "structural", status: "review", year: 2026,
     authors: "K. Ji, O. Kwon",
     title: "Dynamic Performance of Degraded Railway Tracks: Zone-Specific Johnson-Cook Characterization and High-Speed Structural Analysis",
@@ -124,13 +176,14 @@ const PUBLICATIONS = [
     title: "From Unstructured Railway Design Codes to Verifiable Calculations: A Neuro-Symbolic Pipeline with Independent Verification for Automated Railway Track Design",
     venue: "Automation in Construction"
   },
-  {
-    category: "structural", status: "review", year: 2026,
-    authors: "K. Ji, J. Choe",
-    title: "Fatigue Life Assessment and Critical Defect Size of Thermite-Welded Rails under High-Speed Field Loads",
-    venue: "Structural Control and Health Monitoring"
-  },
   /* ---- Published ---- */
+  {
+    category: "structural", status: "published", year: 2026,
+    authors: "K. Ji, J. Choe",
+    title: "Fatigue-Life Assessment and Critical Defect Size of Thermite-Welded Rails Under High-Speed Field Loads",
+    venue: "Structural Control and Health Monitoring",
+    doi: "10.1155/stc/6889216"
+  },
   {
     category: "ai", status: "published", year: 2026,
     authors: "K. Ji, G.-H. Wang, O. Kwon, J.-S. Jeon",

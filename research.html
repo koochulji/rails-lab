@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko" data-lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research — RAILS Lab | KNUT</title>
+<title data-ko="연구 분야 — RAILS Lab | 국립한국교통대학교" data-en="Research — RAILS Lab | KNUT">연구 분야 — RAILS Lab | 국립한국교통대학교</title>
+<script src="js/lang-init.js"></script>
 <link rel="icon" href="assets/knut_emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,85 +15,63 @@
 <header class="site-header">
   <nav class="nav">
     <a class="nav-brand" href="index.html"><span><span class="brand-rails">RAILS</span> Lab</span></a>
-    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="Korea National University of Transportation"><img src="assets/knut_logo_en.jpg" alt="Korea National University of Transportation"></a>
+    <a class="nav-knut" href="https://www.ut.ac.kr/rie.do" target="_blank" rel="noopener" title="국립한국교통대학교 철도인프라공학과 · Korea National University of Transportation">
+      <img lang="ko" src="assets/knut_logo_ko_web.png" alt="국립한국교통대학교">
+      <img lang="en" src="assets/knut_logo_en_web.png" alt="Korea National University of Transportation">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><span lang="ko">홈</span><span lang="en">Home</span></a></li>
+      <li><a href="news.html"><span lang="ko">소식</span><span lang="en">News</span></a></li>
+      <li><a href="professor.html"><span lang="ko">교수 소개</span><span lang="en">Professor</span></a></li>
+      <li><a href="research.html" class="active"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+      <li><a href="projects.html"><span lang="ko">연구 과제</span><span lang="en">Projects</span></a></li>
+      <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+      <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+      <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko">KO</button>
+      <button type="button" data-set-lang="en">EN</button>
+    </div>
     <button class="nav-toggle" aria-label="Menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="news.html">News</a></li>
-      <li><a href="professor.html">Professor</a></li>
-      <li><a href="research.html" class="active">Research</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="members.html">Members</a></li>
-      <li><a href="join.html">Join Us</a></li>
-    </ul>  </nav>
+  </nav>
 </header>
 
 <section class="page-hero">
   <div class="container">
-    <h1>Research</h1>
-    <p>We combine structural engineering, computational mechanics, and artificial intelligence to build the next generation of railway infrastructure technology.</p>
+    <h1><span lang="ko">연구 분야</span><span lang="en">Research</span></h1>
+    <p lang="ko">철도궤도의 구조와 재료를 깊이 이해하고, 실험·현장 계측·수치해석에 데이터와 AI 기술을 접목해 더 안전하고 오래가는 철도 인프라를 만듭니다.</p>
+    <p lang="en">We combine structural engineering, materials research, and data-driven methods to make railway infrastructure safer and longer-lasting.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
 
-    <div class="research-area" id="ai-design">
-      <div class="icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/><path d="M17.5 10v4"/></svg>
-      </div>
-      <div>
-        <h3>Generative AI &amp; Multi-Agent Systems for Structural Design Automation</h3>
-        <p>
-          We develop LLM/VLM-based multi-agent systems that transform unstructured engineering
-          standards into verifiable, code-compliant structural designs. Our flagship line of work,
-          <strong>TrackGenAI</strong>, automates railway track geometry design through a
-          neuro-symbolic pipeline with independent verification — bridging the gap between
-          natural-language design codes and trustworthy engineering calculations.
-        </p>
-        <div class="keyword-row">
-          <span class="keyword">LLM / VLM</span><span class="keyword">Multi-Agent Systems</span><span class="keyword">RAG</span><span class="keyword">Neuro-Symbolic AI</span><span class="keyword">Design Automation</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="research-area" id="lifecycle">
-      <div class="icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6l4 2v4"/><path d="M11 20v-9l4 3v6"/><path d="M17 20V7l4 3v10"/></svg>
-      </div>
-      <div>
-        <h3>Machine Learning for Infrastructure Life-Cycle Management</h3>
-        <p>
-          Using long-term maintenance records and environmental/operational data, we build machine
-          learning models — tree-based ensembles, TabPFN, and survival analysis — that predict the
-          remaining service life of railway tracks and components. We also develop probabilistic
-          life-cycle assessment frameworks that account for imperfect maintenance and structural
-          failure risk, enabling data-driven asset management decisions.
-        </p>
-        <div class="keyword-row">
-          <span class="keyword">Remaining Service Life</span><span class="keyword">Survival Analysis</span><span class="keyword">Probabilistic LCA</span><span class="keyword">Structural Health Monitoring</span><span class="keyword">Asset Management</span>
-        </div>
-      </div>
-    </div>
-
     <div class="research-area" id="structural">
       <div class="icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20"/><path d="M4 18V9l8-5 8 5v9"/><path d="M8 18v-5h8v5"/></svg>
       </div>
       <div>
-        <h3>Railway Track &amp; Bridge Structural Analysis, Fatigue &amp; Reliability</h3>
-        <p>
+        <h3><span lang="ko">철도궤도·교량 구조해석, 피로 및 신뢰성</span><span lang="en">Railway Track &amp; Bridge Structural Analysis, Fatigue &amp; Reliability</span></h3>
+        <p lang="ko">
+          실내 시험, 현장 계측, 유한요소해석을 결합해 철도 인프라의 피로수명과 구조 신뢰성을 평가합니다.
+          최근에는 고속철도 현장 하중을 받는 테르밋 용접 레일의 피로평가, 열화된 궤도의 구간별 Johnson-Cook
+          재료 특성화, 염해를 입은 저진동궤도(LVT) 침목의 비파괴 평가, 극한 하중을 받는 구조물의 취약도 해석을
+          수행했습니다.
+        </p>
+        <p lang="en">
           We assess the fatigue life and structural reliability of railway infrastructure through
           combined laboratory testing, field measurement, and finite element analysis. Recent work
           includes fatigue assessment of thermite-welded rails under high-speed field loads,
-          zone-specific Johnson-Cook material characterization of degraded tracks, and fragility
+          zone-specific Johnson-Cook material characterization of degraded tracks, non-destructive
+          evaluation of chloride-damaged low vibration track (LVT) sleepers, and fragility
           analysis of structures under extreme loads.
         </p>
         <div class="keyword-row">
-          <span class="keyword">Fatigue &amp; Fracture</span><span class="keyword">FEM (ABAQUS)</span><span class="keyword">Field Measurement</span><span class="keyword">Structural Reliability</span><span class="keyword">Dynamic Analysis</span>
+          <span class="keyword"><span lang="ko">피로·파괴</span><span lang="en">Fatigue &amp; Fracture</span></span><span class="keyword"><span lang="ko">유한요소해석(ABAQUS)</span><span lang="en">FEM (ABAQUS)</span></span><span class="keyword"><span lang="ko">현장 계측</span><span lang="en">Field Measurement</span></span><span class="keyword"><span lang="ko">구조 신뢰성</span><span lang="en">Structural Reliability</span></span><span class="keyword"><span lang="ko">동적 해석</span><span lang="en">Dynamic Analysis</span></span><span class="keyword"><span lang="ko">비파괴 평가</span><span lang="en">Non-Destructive Evaluation</span></span>
         </div>
       </div>
     </div>
@@ -102,8 +81,14 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><line x1="6.6" y1="7.2" x2="10.2" y2="10.4"/><line x1="17.4" y1="7.2" x2="13.8" y2="10.4"/><line x1="6.6" y1="16.8" x2="10.2" y2="13.6"/><line x1="17.4" y1="16.8" x2="13.8" y2="13.6"/></svg>
       </div>
       <div>
-        <h3>Computational Mechanics &amp; Advanced Construction Materials</h3>
-        <p>
+        <h3><span lang="ko">첨단 건설재료 및 계산역학</span><span lang="en">Advanced Construction Materials &amp; Computational Mechanics</span></h3>
+        <p lang="ko">
+          고분자–광물 계면의 분자동역학 해석부터 광대역 진동저감을 위한 TPMS 기반 메타구조의 역설계까지,
+          여러 스케일에 걸쳐 재료와 구조를 연구합니다. 응용 재료 연구로는 하이브리드 탄소계 소재를 활용한
+          저전력 융빙 콘크리트, 상변화물질(PCM)을 혼입한 시멘트계 복합재료, 친환경 지오폴리머 결합재를 개발하고
+          있습니다.
+        </p>
+        <p lang="en">
           From molecular dynamics simulation of polymer–mineral interfaces to inverse design of
           TPMS-based meta-structures for broadband vibration attenuation, we study materials and
           structures across scales. Applied material research includes low-power de-icing concrete
@@ -111,7 +96,55 @@
           binders for sustainable construction.
         </p>
         <div class="keyword-row">
-          <span class="keyword">Molecular Dynamics</span><span class="keyword">Meta-Structures / TPMS</span><span class="keyword">Multiscale Modeling</span><span class="keyword">De-icing Concrete</span><span class="keyword">Sustainable Materials</span>
+          <span class="keyword"><span lang="ko">융빙 콘크리트</span><span lang="en">De-icing Concrete</span></span><span class="keyword"><span lang="ko">메타구조·TPMS</span><span lang="en">Meta-Structures / TPMS</span></span><span class="keyword"><span lang="ko">분자동역학</span><span lang="en">Molecular Dynamics</span></span><span class="keyword"><span lang="ko">멀티스케일 모델링</span><span lang="en">Multiscale Modeling</span></span><span class="keyword"><span lang="ko">친환경 재료</span><span lang="en">Sustainable Materials</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="research-area" id="lifecycle">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6l4 2v4"/><path d="M11 20v-9l4 3v6"/><path d="M17 20V7l4 3v10"/></svg>
+      </div>
+      <div>
+        <h3><span lang="ko">데이터 기반 인프라 유지관리 및 생애주기 관리</span><span lang="en">Machine Learning for Infrastructure Life-Cycle Management</span></h3>
+        <p lang="ko">
+          장기 유지보수 이력과 환경·운영 데이터를 바탕으로 트리 기반 앙상블, TabPFN, 생존분석 등 머신러닝 모델을
+          구축해 궤도와 부품의 잔존수명을 예측합니다. 또한 불완전 보수와 구조 파괴 위험을 고려한 확률론적
+          생애주기 평가 체계를 개발해 데이터에 근거한 자산관리 의사결정을 지원합니다.
+        </p>
+        <p lang="en">
+          Using long-term maintenance records and environmental/operational data, we build machine
+          learning models — tree-based ensembles, TabPFN, and survival analysis — that predict the
+          remaining service life of railway tracks and components. We also develop probabilistic
+          life-cycle assessment frameworks that account for imperfect maintenance and structural
+          failure risk, enabling data-driven asset management decisions.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword"><span lang="ko">잔존수명 예측</span><span lang="en">Remaining Service Life</span></span><span class="keyword"><span lang="ko">생존분석</span><span lang="en">Survival Analysis</span></span><span class="keyword"><span lang="ko">확률론적 생애주기 평가</span><span lang="en">Probabilistic LCA</span></span><span class="keyword"><span lang="ko">구조건전성 모니터링</span><span lang="en">Structural Health Monitoring</span></span><span class="keyword"><span lang="ko">자산관리</span><span lang="en">Asset Management</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="research-area" id="ai-design">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v4a2 2 0 0 0 2 2H14"/><path d="M17.5 10v4"/></svg>
+      </div>
+      <div>
+        <h3><span lang="ko">생성형 AI 기반 궤도설계 자동화</span><span lang="en">Generative AI &amp; Multi-Agent Systems for Structural Design Automation</span></h3>
+        <p lang="ko">
+          LLM/VLM 기반 멀티에이전트 시스템으로 비정형 설계기준을 검증 가능한 설계 계산으로 바꾸는 연구를
+          수행합니다. 대표 연구인 <strong>TrackGenAI</strong>는 독립 검증 단계를 갖춘 뉴로-심볼릭 파이프라인으로
+          궤도 선형설계를 자동화하여, 자연어로 쓰인 설계기준과 신뢰할 수 있는 공학 계산 사이의 간극을 메웁니다.
+        </p>
+        <p lang="en">
+          We develop LLM/VLM-based multi-agent systems that transform unstructured engineering
+          standards into verifiable, code-compliant structural designs. Our flagship line of work,
+          <strong>TrackGenAI</strong>, automates railway track geometry design through a
+          neuro-symbolic pipeline with independent verification — bridging the gap between
+          natural-language design codes and trustworthy engineering calculations.
+        </p>
+        <div class="keyword-row">
+          <span class="keyword">LLM / VLM</span><span class="keyword"><span lang="ko">멀티에이전트 시스템</span><span lang="en">Multi-Agent Systems</span></span><span class="keyword">RAG</span><span class="keyword"><span lang="ko">뉴로-심볼릭 AI</span><span lang="en">Neuro-Symbolic AI</span></span><span class="keyword"><span lang="ko">설계 자동화</span><span lang="en">Design Automation</span></span>
         </div>
       </div>
     </div>
@@ -124,27 +157,29 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="assets/knut_emblem.png" alt="KNUT emblem">
+          <img src="assets/knut_emblem.png" alt="">
           <div>
             <div class="fb-name">RAILS Lab</div>
-            <div class="fb-sub">Railway AI &amp; Intelligent Life-cycle Systems</div>
+            <div class="fb-sub"><span lang="ko">철도궤도 구조·재료 및 유지관리 연구실</span><span lang="en">Railway AI &amp; Intelligent Life-cycle Systems</span></div>
           </div>
         </div>
-        <p>Department of Railway Infrastructure Engineering<br>
+        <p lang="ko">국립한국교통대학교 철도대학 철도인프라공학과<br>
+        (16106) 경기도 의왕시 철도박물관로 157</p>
+        <p lang="en">Department of Railway Infrastructure Engineering<br>
         Korea National University of Transportation<br>
         157 Cheoldobangmulgwan-ro, Uiwang-si, Gyeonggi-do, Republic of Korea</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4><span lang="ko">바로가기</span><span lang="en">Pages</span></h4>
         <ul>
-          <li><a href="research.html">Research</a></li>
-          <li><a href="publications.html">Publications</a></li>
-          <li><a href="members.html">Members</a></li>
-          <li><a href="join.html">Join Us</a></li>
+          <li><a href="research.html"><span lang="ko">연구 분야</span><span lang="en">Research</span></a></li>
+          <li><a href="publications.html"><span lang="ko">논문</span><span lang="en">Publications</span></a></li>
+          <li><a href="members.html"><span lang="ko">구성원</span><span lang="en">Members</span></a></li>
+          <li><a href="join.html"><span lang="ko">학생 모집</span><span lang="en">Join Us</span></a></li>
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h4><span lang="ko">연락처</span><span lang="en">Contact</span></h4>
         <ul>
           <li><a href="mailto:kji9@ut.ac.kr">kji9@ut.ac.kr</a></li>
           <li><a href="https://www.ut.ac.kr" target="_blank" rel="noopener">ut.ac.kr</a></li>
@@ -152,8 +187,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 RAILS Lab, Korea National University of Transportation.</span>
-      <span>Prof. Koochul Ji</span>
+      <span><span lang="ko">© 2026 RAILS Lab, 국립한국교통대학교.</span><span lang="en">© 2026 RAILS Lab, Korea National University of Transportation.</span></span>
+      <span><span lang="ko">지구철 교수</span><span lang="en">Prof. Koochul Ji</span></span>
     </div>
   </div>
 </footer>
