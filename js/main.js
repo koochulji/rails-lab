@@ -143,6 +143,18 @@ function renderProjects() {
 }
 
 /* ---- Publications ------------------------------------------------------- */
+/* JCR line for published papers whose journal is listed in JOURNAL_METRICS */
+function jcrLine(p) {
+  if (p.status !== "published" || typeof JOURNAL_METRICS === "undefined") return "";
+  const m = JOURNAL_METRICS[p.venue];
+  if (!m || !m.quartile) return "";
+  const q = m.quartile.toLowerCase();
+  const rank = m.rank && m.total ? `${m.rank}/${m.total}` : "";
+  const parts = [rank, m.category, m.impact_factor ? `IF ${m.impact_factor}` : ""].filter(Boolean).join(" · ");
+  return `
+        <span class="jcr-line"><span class="jcr-q jcr-${q}">${m.quartile}</span><span class="jcr-detail">JCR ${parts}</span></span>`;
+}
+
 function renderPublications() {
   const wrap = document.querySelector("[data-pub-list]");
   if (!wrap || typeof PUBLICATIONS === "undefined") return;
@@ -163,7 +175,7 @@ function renderPublications() {
       <li class="pub-item">
         <span class="authors">${highlightMe(p.authors)}</span>
         <span class="title">${p.title}${badge}</span>
-        ${venue}${doi}
+        ${venue}${doi}${jcrLine(p)}
       </li>`;
   }).join("");
 

@@ -47,7 +47,7 @@ const NEWS = [
   {
     date: "2026.08",
     tag: "Recruiting",
-    title_ko: "창립 멤버를 모집합니다!",
+    title_ko: "오픈 멤버를 모집합니다!",
     title_en: "We are recruiting founding members!",
     body_ko: "RAILS Lab의 첫 대학원생(석사·박사·석박사통합과정)과 학부연구생을 모집합니다. 자세한 내용은 학생 모집 페이지를 참고하세요.",
     body_en: "RAILS Lab is looking for its first graduate students (M.S. / Ph.D. / combined) and undergraduate research interns. See the Join Us page for details."
@@ -137,6 +137,30 @@ const PROJECTS = [
    Titles stay in English in both languages.
    Author name "K. Ji" is automatically highlighted.
    ------------------------------------------------------------------------- */
+/* ---- Journal metrics (Clarivate JCR) ------------------------------------
+   Source: Journal Citation Reports released June 2026 (2025 JIF).
+   For journals in several Web of Science categories, the best-ranked
+   category is shown. The key must match a publication's "venue" exactly.
+   Shown only for published papers. Update once a year after the June release.
+   ------------------------------------------------------------------------- */
+const JOURNAL_METRICS = {
+  "Developments in the Built Environment":                    { quartile: "Q1", rank: 10,  total: 194, category: "Engineering, Civil",                      impact_factor: "8.7" },
+  "Construction and Building Materials":                      { quartile: "Q1", rank: 9,   total: 194, category: "Engineering, Civil",                      impact_factor: "8.9" },
+  "Engineering Structures":                                   { quartile: "Q1", rank: 16,  total: 194, category: "Engineering, Civil",                      impact_factor: "7.6" },
+  "Case Studies in Construction Materials":                   { quartile: "Q1", rank: 18,  total: 194, category: "Engineering, Civil",                      impact_factor: "6.9" },
+  "Structural Control and Health Monitoring":                 { quartile: "Q1", rank: 34,  total: 194, category: "Engineering, Civil",                      impact_factor: "5.0" },
+  "Engineering Geology":                                      { quartile: "Q1", rank: 3,   total: 68,  category: "Engineering, Geological",                 impact_factor: "10.3" },
+  "Acta Geotechnica":                                         { quartile: "Q1", rank: 10,  total: 68,  category: "Engineering, Geological",                 impact_factor: "6.5" },
+  "Computers and Geotechnics":                                { quartile: "Q1", rank: 19,  total: 261, category: "Geosciences, Multidisciplinary",          impact_factor: "7.1" },
+  "Applied Clay Science":                                     { quartile: "Q1", rank: 2,   total: 30,  category: "Mineralogy",                              impact_factor: "5.2" },
+  "International Journal of Concrete Structures and Materials": { quartile: "Q1", rank: 20, total: 104, category: "Construction & Building Technology",    impact_factor: "4.6" },
+  "Polymers":                                                 { quartile: "Q1", rank: 18,  total: 96,  category: "Polymer Science",                         impact_factor: "5.8" },
+  "Materials":                                                { quartile: "Q2", rank: 25,  total: 97,  category: "Metallurgy & Metallurgical Engineering",  impact_factor: "3.7" },
+  "Sustainability":                                           { quartile: "Q2", rank: 70,  total: 202, category: "Environmental Studies",                   impact_factor: "4.1" },
+  "Journal of Civil Engineering and Management":              { quartile: "Q2", rank: 75,  total: 194, category: "Engineering, Civil",                      impact_factor: "3.0" },
+  "International Journal for Multiscale Computational Engineering": { quartile: "Q3", rank: 114, total: 179, category: "Engineering, Multidisciplinary", impact_factor: "1.1" }
+};
+
 const PUB_CATEGORIES = {
   ai: "AI · Machine Learning · Smart Infrastructure",
   structural: "Structural Engineering · Fatigue & Fracture",
@@ -228,9 +252,10 @@ const PUBLICATIONS = [
   },
   {
     category: "materials", status: "published", year: 2025,
-    authors: "K. Ji, S. Wi, H. Jun, J. Suh, H. Song, J. Yoon",
-    title: "Development of Thermal Enhanced Cementitious Materials with Micro-Encapsulated PCM",
-    venue: ""
+    authors: "K. Ji, S. Wi, H. Jun, J.-I. Suh, H. Song, J. Yoon",
+    title: "Development of Thermally Enhanced Cementitious Materials with Microencapsulated PCM for Railway Infrastructure",
+    venue: "International Journal of Concrete Structures and Materials",
+    doi: "10.1186/s40069-025-00861-6"
   },
   {
     category: "structural", status: "published", year: 2024,

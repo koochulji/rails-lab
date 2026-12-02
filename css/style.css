@@ -666,6 +666,19 @@ a.card-link:hover { text-decoration: none; }
 }
 .pub-item .doi { font-size: 0.85rem; white-space: nowrap; }
 
+.jcr-line { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 0.82rem; color: var(--gray); }
+.jcr-q {
+  font-size: 0.72rem;
+  font-weight: 800;
+  border-radius: 6px;
+  padding: 1px 8px;
+  letter-spacing: 0.03em;
+}
+.jcr-q1 { background: var(--burgundy); color: #fff; }
+.jcr-q2 { background: var(--burgundy-tint); color: var(--burgundy); }
+.jcr-q3, .jcr-q4 { background: #ECEFF1; color: #546E7A; }
+.jcr-note { font-size: 0.85rem; color: var(--gray); margin: -16px 0 24px; }
+
 .status-review { background: #FFF3E0; color: #B26A00; }
 .status-prep { background: #ECEFF1; color: #546E7A; }
 
